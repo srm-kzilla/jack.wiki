@@ -1,3 +1,4 @@
+
 _Now when you met Jack, you **loved him so much** that you wanted him to be in your servers as well._
 
 Here's how you can be Jack your own❤️, _yes your very own_
@@ -21,12 +22,12 @@ Pre requisites:
 
 1. Fork this repository to make this your own (make sure you link back to us with proper credits)
 2. Make a .env (environment file) and place the environment variables:
-        * DATABASE_URI       => Database URI for all events, polls etc.
-        * EVENT_DATABASE_URI => Event Database URI 
-        * DISCORD_TOKEN      => Your discord token which you got from Discord Developer Portal
-        * XYZ_WEBHOOK_TOKEN  => KZILLA.XYZ API Token to use KZILLA.XYZ
-        * LOGGER_CHANNEL_ID  => The Logger Channel ID where Jack will log all the certificate logs
-        * OPERATOR_ROLE_ID   => Role ID which is capable of using Mod Jack Commands>
+* DATABASE_URI       => Database URI for all events, polls etc.
+	* EVENT_DATABASE_URI => Event Database URI
+	 * DISCORD_TOKEN      => Your discord token which you got from Discord Developer Portal
+	* XYZ_WEBHOOK_TOKEN  => KZILLA.XYZ API Token to use KZILLA.XYZ<br>
+	* LOGGER_CHANNEL_ID  => The Logger Channel ID where Jack will log all the certificate logs
+    * OPERATOR_ROLE_ID   => Role ID which is capable of using Mod Jack Commands
 3. Install all the dependencies using command `yarn`
 4. Build the Typescript files using command `yarn dev`
 5. Deploy it to a server (Refer Section _Deployment_)
